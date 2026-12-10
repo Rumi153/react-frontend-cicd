@@ -1,7 +1,7 @@
 function App() {
   return (
     <div style={{ textAlign: "center", marginTop: "80px", fontFamily: "Arial" }}>
-      <h1>Broken Heading</h1>
+      <h1>React Frontend on Docker</h1>
       <h2>Rumman Talpur - 24SP-042-CS</h2>
     </div>
   );
